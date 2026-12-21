@@ -1,0 +1,1 @@
+[Issues](https://github.com/lm705/vair/issues) · [Releases](https://github.com/lm705/vair/releases) · Новости: [t.me/vair705](https://t.me/vair705) · Связь с автором: [t.me/mial705](https://t.me/mial705)
